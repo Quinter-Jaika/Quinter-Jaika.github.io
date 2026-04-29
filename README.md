@@ -1,47 +1,57 @@
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&pause=1000&color=F9A8D4&center=true&vCenter=true&width=500&lines=Quinter+Jaika;Pastel+Goth+Networks;Ethical+Menace+%3A)" alt="Typing SVG" />
+</p>
+
 <h1 align="center">
-  👋 Hey, I'm Quinter Jaika
+  🦇 ✨ QUINTER JAIKA ✨ 🦇
 </h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=435&lines=Networks+%26+Cybersecurity+Student;Part-Time+Problem+Solver;Full-Time+Curious+Human" alt="Typing SVG" />
+  <strong>Network whisperer · Cybersecurity witch · Documentation goblin</strong>
 </p>
 
-## 🧐 Who am I?
+## 🕸️ whoami
 
-> Versatile Computer Networks and Cybersecurity student who actually **builds things**, breaks them safely, and then fixes them better.
+> Computer Networks and Cybersecurity student who builds things, secures networks, and writes documentation so good it makes people cry (happy tears).
 
-🔐 Certified in **Cisco, Huawei, and IBM**  
-🛠️ Built an encrypted file portal (AES + Flask)  
-📶 Configured real APs and switches at Kenya Forest Service  
-🎮 Bootcamp lead — because teaching = learning twice
-
----
-
-## ⚡ Quick hits
-
-| I do this | And this | Also this |
-|-----------|----------|-----------|
-| Network config | Vulnerability testing | Technical writing |
-| Python scripts | ICT support | Documentation |
-| Encryption | Troubleshooting | Making things look good |
+🔮 **Certified chaos tamer:** Cisco • Huawei • IBM  
+🛠️ **Built:** AES encrypted file portal (Flask + Python)  
+📶 **Configured:** Real APs & switches at Kenya Forest Service  
+🎤 **Led:** Cybersecurity bootcamp (yes, i wore black)
 
 ---
 
-## 🚧 What I'm working on
-
-- [ ] Finishing my BSc (2027 🎓)
-- [ ] Building a home lab for malware analysis
-- [ ] Making this README even sillier
+## ⚡ Currently manifesting
+while True:
+- [ ]    learn()
+- [ ]    break_something_safely()
+- [ ]     fix_it_better()
+- [ ]     add_sparkles()
+- [ ] 🎓 Finishing BSc (2027 — the year of the goth graduation)
+- [ ]  🏗️ Building a home lab for malware analysis (in my bedroom, very metal)
+- [ ] ✨ Making this README even more unhinged
 
 ---
 
-## 📍 Find me
-- 💼 [LinkedIn](linkedin.com/in/quinter-gwahala-jaika)
-- 🐙 [GitHub](https://github.com/Quinter-Jaika)
+### 🧰 Toolbox of shadows
+
+| **networking** | **security** | **dev & docs** |
+|----------------|--------------|----------------|
+| APs & Switches | OWASP ZAP | Python/Flask |
+| LAN config | Burp Suite | Technical writing |
+| Troubleshooting | Vulnerability scanning | Git & GitHub |
+
+---
+
+### 📍 Find me (I don't bite... much)
+
+🦇 [LinkedIn](https://linkedin.com/in/quinter-gwahala-jaika)  
+🐙 [GitHub](https://github.com/Quinter-Jaika)
 
 ---
 
 <p align="center">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px">
-  Thanks for stopping by!
+  <img src="https://i.imgur.com/eN8KO4c.png" width="40">
+  <br>
+  <i>keep your shell black and your heart pastel</i>
 </p>
