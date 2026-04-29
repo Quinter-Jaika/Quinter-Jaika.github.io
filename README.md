@@ -5,7 +5,6 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=435&lines=Networks+%26+Cybersecurity+Student;Part-Time+Problem+Solver;Full-Time+Curious+Human" alt="Typing SVG" />
 </p>
----
 
 ## 🧐 Who am I?
 
@@ -24,7 +23,7 @@
 |-----------|----------|-----------|
 | Network config | Vulnerability testing | Technical writing |
 | Python scripts | ICT support | Documentation |
-| Encryption | Troubleshooting | Making things look good ✨ |
+| Encryption | Troubleshooting | Making things look good |
 
 ---
 
