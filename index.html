@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Quinter Jaika · Pastel Goth CV</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: radial-gradient(circle at 10% 20%, #0d0a1a 0%, #05030f 100%);
+      font-family: 'Segoe UI', 'Courier New', monospace, system-ui;
+      color: #e9d5ff;
+      line-height: 1.5;
+      padding: 2rem 1rem;
+      position: relative;
+    }
+
+    /* subtle goth pattern overlay */
+    body::before {
+      content: "🦇 ✨ 🕸️ 🌙 🕷️";
+      position: fixed;
+      bottom: 10px;
+      right: 10px;
+      font-size: 40px;
+      opacity: 0.08;
+      pointer-events: none;
+      white-space: pre;
+      z-index: 0;
+    }
+
+    .container {
+      max-width: 950px;
+      margin: 0 auto;
+      background: rgba(26, 20, 45, 0.85);
+      backdrop-filter: blur(12px);
+      border-radius: 2rem;
+      padding: 2rem;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.6), 0 0 0 2px #2e1a47, 0 0 0 5px #0d0a1a;
+      border: 1px solid #c084fc30;
+      position: relative;
+      z-index: 1;
+    }
+
+    h1 {
+      font-size: 3rem;
+      background: linear-gradient(135deg, #f9a8d4, #c084fc, #86efac);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      margin-bottom: 0.25rem;
+      letter-spacing: -0.5px;
+      text-shadow: 0 0 8px #c084fc40;
+    }
+
+    .subhead {
+      color: #a78bfa;
+      border-left: 3px solid #f9a8d4;
+      padding-left: 1rem;
+      margin: 1rem 0 2rem 0;
+      font-style: italic;
+    }
+
+    h2 {
+      font-size: 1.6rem;
+      margin: 2rem 0 1rem 0;
+      color: #f9a8d4;
+      border-bottom: 2px dotted #c084fc;
+      padding-bottom: 0.3rem;
+      display: inline-block;
+    }
+
+    /* gothic dividers */
+    hr {
+      margin: 0.5rem 0 1.5rem;
+      border: none;
+      height: 2px;
+      background: linear-gradient(90deg, #2e1a47, #c084fc, #2e1a47);
+    }
+
+    .job, .edu-item, .cert-item {
+      margin-bottom: 1.5rem;
+      background: #0d0a1a60;
+      padding: 1rem;
+      border-radius: 1rem;
+      border-left: 3px solid #86efac;
+      transition: 0.2s;
+    }
+
+    .job:hover, .edu-item:hover, .cert-item:hover {
+      background: #1a142d;
+      transform: translateX(5px);
+    }
+
+    .job-title {
+      font-weight: bold;
+      color: #f9a8d4;
+      font-size: 1.1rem;
+    }
+
+    .company {
+      color: #a78bfa;
+      font-size: 0.9rem;
+    }
+
+    .date {
+      float: right;
+      color: #86efac;
+      font-size: 0.8rem;
+      font-family: monospace;
+    }
+
+    ul {
+      margin-left: 1.5rem;
+      margin-top: 0.6rem;
+      list-style-type: none;
+    }
+
+    li {
+      margin: 0.5rem 0;
+      position: relative;
+      padding-left: 1.2rem;
+    }
+
+    li::before {
+      content: "🖤";
+      position: absolute;
+      left: -0.2rem;
+      color: #f9a8d4;
+      font-size: 0.8rem;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+      margin: 1rem 0;
+    }
+
+    .skill-tag {
+      background: #0d0a1a;
+      padding: 0.4rem 1rem;
+      border-radius: 2rem;
+      font-size: 0.8rem;
+      border: 1px solid #f9a8d4;
+      color: #e9d5ff;
+      transition: 0.2s;
+    }
+
+    .skill-tag:hover {
+      background: #c084fc30;
+      border-color: #86efac;
+      transform: scale(1.02);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 2.5rem;
+      padding-top: 1rem;
+      font-size: 0.75rem;
+      color: #7c3aed60;
+      border-top: 1px dashed #c084fc40;
+    }
+
+    a {
+      color: #86efac;
+      text-decoration: none;
+      transition: 0.2s;
+    }
+
+    a:hover {
+      color: #f9a8d4;
+      text-shadow: 0 0 4px #f9a8d4;
+    }
+
+    /* little bat emoji decorations */
+    .bat-corner {
+      position: fixed;
+      bottom: 15px;
+      left: 15px;
+      font-size: 24px;
+      opacity: 0.2;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    @media (max-width: 650px) {
+      .container { padding: 1.2rem; }
+      h1 { font-size: 2rem; }
+      .date { float: none; display: block; margin-top: 0.3rem; }
+    }
+  </style>
+</head>
+<body>
+<div class="bat-corner">🦇 🕸️ 🦇</div>
+<div class="container">
+  <h1>Quinter Jaika</h1>
+  <div class="subhead">
+    🦇 Cyberwitch · Network whisperer · Pastel goth with a terminal <br>
+    📡 "I break things so i can fix them prettier"
+  </div>
+
+  <h2>🕸️ Summary</h2>
+  <p>Computer Networks and Cybersecurity student with <strong>hands-on chaos + order</strong> energy. I build systems, secure networks, and write documentation that actually makes sense. Certified by Cisco, Huawei, and IBM. Looking for an internship where I can wear black lipstick and zap vulnerabilities ethically.</p>
+  <hr>
+
+  <h2>🎓 Education // dark academia era</h2>
+  <div class="edu-item">
+    <strong>✨ BSc. Computer Networks and Cybersecurity</strong><br>
+    Strathmore University · Expected 2027
+  </div>
+
+  <h2>📜 Certifications // badges of honor</h2>
+  <div class="cert-item">
+    <ul>
+      <li><strong>HCIA-Security</strong> — Huawei ✦ 2025</li>
+      <li><strong>CCNA</strong> — Cisco ✦ 2024</li>
+      <li><strong>Data Fundamentals</strong> — IBM SkillsBuild ✦ 2024</li>
+      <li><strong>IT Essentials</strong> — Cisco ✦ 2023</li>
+    </ul>
+  </div>
+
+  <h2>💼 Cursed but fruitful work experience</h2>
+  
+  <div class="job">
+    <div class="job-title">🔮 ICT Attachee <span class="date">🌙 feb 2026 – apr 2026</span></div>
+    <div class="company">Kenya Forest Service, Nairobi</div>
+    <ul>
+      <li>Built a data reconciliation tool + Inventory Information System (because spreadsheets were crying)</li>
+      <li>Configured APs & switches — yes, the wifi works now</li>
+      <li>Network security review + formal report (very professional, very spooky)</li>
+      <li>Resolved hardware, printer, and "have you tried turning it off and on again" issues</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-title">🐍 Cybersecurity Intern (Remote) <span class="date">🦇 dec 2025 – jan 2026</span></div>
+    <div class="company">Future Interns</div>
+    <ul>
+      <li>Hunted SQLi, XSS, and auth flaws with OWASP ZAP + Burp Suite</li>
+      <li>Built an AES-encrypted file portal (Flask + Python) — because privacy is punk</li>
+      <li>Wrote documentation so clear it haunts you nicely</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-title">🖥️ Assistant Computer Lab Technician <span class="date">🥀 jan 2024 – mar 2024</span></div>
+    <div class="company">Kianda School, Nairobi</div>
+    <ul>
+      <li>Installed/config systems, kept the gremlins out of the hardware</li>
+      <li>ICT training support + event tech setup (cables crossed? not on my watch)</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-title">⚡ Cybersecurity Bootcamp Lead <span class="date">✨ mar 2025</span></div>
+    <div class="company">Huawei, Nairobi</div>
+    <ul>
+      <li>Led a squad through security simulations & vulnerability analysis</li>
+      <li>Presented findings like a goth ted talk — technical communication = unlocked</li>
+    </ul>
+  </div>
+
+  <h2>🧰 Dark skills arsenal</h2>
+  <div class="skills">
+    <span class="skill-tag">🕸️ ICT Support</span>
+    <span class="skill-tag">📡 Network Config</span>
+    <span class="skill-tag">🔐 Cybersecurity</span>
+    <span class="skill-tag">🐍 Python/Flask</span>
+    <span class="skill-tag">⚔️ Vuln Testing</span>
+    <span class="skill-tag">📝 Tech Writing</span>
+    <span class="skill-tag">🗃️ Data Validation</span>
+    <span class="skill-tag">👥 Team Lead</span>
+  </div>
+
+  <footer style="color=#a78bfa">
+    🦇 Built with black coffee, pastel despair, and &lt;3 <br>
+    <a href="#">⬆️ back to the coffin ⬆️</a> • <a href="https://github.com/yourusername">🐙 github</a> • <a href="#">📧 haunt me via email</a>
+  </footer>
+</div>
+</body>
+</html>
