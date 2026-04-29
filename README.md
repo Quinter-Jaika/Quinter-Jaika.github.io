@@ -51,7 +51,6 @@ while True:
 ---
 
 <p align="center">
-  <img src="https://i.imgur.com/eN8KO4c.png" width="40">
   <br>
   <i>keep your shell black and your heart pastel</i>
 </p>
